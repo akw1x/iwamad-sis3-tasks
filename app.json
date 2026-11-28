@@ -1,25 +1,22 @@
 {
   "expo": {
-    "name": "iwamad-sis3-tasks",
+    "name": "Task Manager",
     "slug": "iwamad-sis3-tasks",
+    "scheme": "iwamad-sis3-tasks",
     "version": "1.0.0",
     "orientation": "portrait",
-    "icon": "./assets/icon.png",
     "userInterfaceStyle": "light",
-    "ios": {
-      "supportsTablet": true
-    },
-    "android": {
-      "adaptiveIcon": {
-        "backgroundColor": "#E6F4FE",
-        "foregroundImage": "./assets/android-icon-foreground.png",
-        "backgroundImage": "./assets/android-icon-background.png",
-        "monochromeImage": "./assets/android-icon-monochrome.png"
-      },
-      "predictiveBackGestureEnabled": false
-    },
+    "newArchEnabled": true,
     "web": {
-      "favicon": "./assets/favicon.png"
+      "bundler": "metro",
+      "output": "single"
+    },
+    "plugins": [
+      "expo-router"
+    ],
+    "experiments": {
+      "baseUrl": "/iwamad-sis3-tasks",
+      "typedRoutes": true
     }
   }
 }
